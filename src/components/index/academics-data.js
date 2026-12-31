@@ -205,7 +205,7 @@ export const PUBLICATIONS = {
     venue: 'COLT 2021',
     resourceGroups: [
       [link('https://arxiv.org/abs/2104.12946', 'arXiv')],
-      [link('http://proceedings.mlr.press/v134/li21c.html', 'proceedings')],
+      [link('https://proceedings.mlr.press/v134/li21c.html', 'proceedings')],
       [link('/docs/posters/lwy21.pdf', 'poster')],
       [
         link('https://www.youtube.com/watch?v=c7TrpsmxoMY', 'long talk @ CMU'),
@@ -213,7 +213,7 @@ export const PUBLICATIONS = {
         link('/docs/slides/lwy21.pdf', 'slides'),
       ],
       [
-        link('http://www.learningtheory.org/colt2021/virtual/poster_1322.html', 'talk @ COLT'),
+        link('https://www.learningtheory.org/colt2021/virtual/poster_1322.html', 'talk @ COLT'),
         text(', '),
         link('/docs/slides/lwy21_colt.pdf', 'slides'),
       ],
@@ -246,7 +246,7 @@ export const PUBLICATIONS = {
     venue: 'APPROX 2019',
     resourceGroups: [
       [link('https://arxiv.org/abs/1909.10668', 'arXiv')],
-      [link('http://dx.doi.org/10.4230/LIPIcs.APPROX-RANDOM.2019.1', 'proceedings')],
+      [link('https://dx.doi.org/10.4230/LIPIcs.APPROX-RANDOM.2019.1', 'proceedings')],
     ],
   },
   FWY2019a: {
@@ -257,7 +257,7 @@ export const PUBLICATIONS = {
     venueNote: ', selected for a long talk',
     resourceGroups: [
       [link('https://arxiv.org/abs/1905.06394', 'arXiv')],
-      [link('http://proceedings.mlr.press/v97/yasuda19a.html', 'proceedings')],
+      [link('https://proceedings.mlr.press/v97/yasuda19a.html', 'proceedings')],
       [link('/docs/posters/fwy19.pdf', 'poster')],
       [
         link('https://slideslive.com/38917909/optimization-and-graphical-models?t=0', 'talk @ ICML'),
@@ -307,7 +307,7 @@ export const THESES = [
     committee: [
       link('https://www.math.cmu.edu/~iantice/', 'Ian Tice'),
       text(' (Chair), '),
-      link('http://giovannileoni.weebly.com/', 'Giovanni Leoni'),
+      link('https://giovannileoni.weebly.com/', 'Giovanni Leoni'),
       text(', '),
       link('https://sites.google.com/berkeley.edu/fweber', 'Franziska Weber'),
     ],
@@ -321,7 +321,7 @@ export const THESES = [
 export const TEACHING = [
   {
     course: '15-859 Algorithms for Big Data',
-    href: 'http://www.cs.cmu.edu/~dwoodruf/teaching/15859-fall21/',
+    href: 'https://www.cs.cmu.edu/~dwoodruf/teaching/15859-fall21/',
     role: 'TA',
     term: 'Fall 2021',
   },

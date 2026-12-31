@@ -3,7 +3,7 @@
     "sem": "Spring",
     "year": 2021,
     "courses": [
-      {"name": "Graduate Artificial Intelligence", "number": "15-780", "graduate": true, "url": "http://www.cs.cmu.edu/~15780/"}
+      {"name": "Graduate Artificial Intelligence", "number": "15-780", "graduate": true, "url": "https://www.cs.cmu.edu/~15780/"}
     ]
   },
   "fall20": {
@@ -28,9 +28,9 @@
     "year": 2018,
     "courses": [
       {"name": "Master's Degree Research", "number": "21-901", "graduate": true},
-      {"name": "Advanced Algorithms", "number": "15-850", "graduate": true, "url": "http://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15850-f18/www/"},
-      {"name": "Advances in Coding Theory", "number": "15-859", "graduate": true, "url": "http://www.cs.cmu.edu/~venkatg/teaching/au18-coding-theory/"},
-      {"name": "Constructive Logic", "number": "15-317", "url": "http://www.cs.cmu.edu/~crary/317-f18/"},
+      {"name": "Advanced Algorithms", "number": "15-850", "graduate": true, "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15850-f18/www/"},
+      {"name": "Advances in Coding Theory", "number": "15-859", "graduate": true, "url": "https://www.cs.cmu.edu/~venkatg/teaching/au18-coding-theory/"},
+      {"name": "Constructive Logic", "number": "15-317", "url": "https://www.cs.cmu.edu/~crary/317-f18/"},
       {"name": "Machine Learning with Large Datasets", "number": "10-605", "graduate": true, "url": "https://sites.google.com/site/scalableml2018f/"},
       {"name": "MCS Looking Forward", "number": "38-430"},
       {"name": "MCS Engage in Service", "number": "38-220"},
@@ -46,7 +46,7 @@
       {"name": "Probability", "number": "21-721", "graduate": true},
       {"name": "Algorithms", "number": "15-451", "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15451-s18/www/"},
       {"name": "Parallel Computer Architecture and Programming", "number": "15-418", "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15418-s18/www/"},
-      {"name": "Machine Learning", "number": "10-601", "graduate": true, "url": "http://www.cs.cmu.edu/~mgormley/courses/10601-s18/index.html"},
+      {"name": "Machine Learning", "number": "10-601", "graduate": true, "url": "https://www.cs.cmu.edu/~mgormley/courses/10601-s18/index.html"},
       {"name": "MCS PROPEL", "number": "38-301"}
     ]
   },
@@ -54,11 +54,11 @@
     "sem": "Fall",
     "year": 2017,
     "courses": [
-      {"name": "Discrete Mathematics", "number": "21-701", "graduate": true, "url": "http://www.borisbukh.org/DiscreteMath17/"},
+      {"name": "Discrete Mathematics", "number": "21-701", "graduate": true, "url": "https://www.borisbukh.org/DiscreteMath17/"},
       {"name": "Measure and Integration", "number": "21-720", "graduate": true},
       {"name": "Introduction to Differential Equations", "number": "21-632", "graduate": true},
-      {"name": "Algorithms for Big Data", "number": "15-859", "graduate": true, "url": "http://www.cs.cmu.edu/afs/cs/user/dwoodruf/www/teaching/15859-fall17/"},
-      {"name": "Computational Models of Neural Systems", "number": "15-883", "graduate": true, "url": "http://www.cs.cmu.edu/afs/cs/academic/class/15883-f17/"},
+      {"name": "Algorithms for Big Data", "number": "15-859", "graduate": true, "url": "https://www.cs.cmu.edu/afs/cs/user/dwoodruf/www/teaching/15859-fall17/"},
+      {"name": "Computational Models of Neural Systems", "number": "15-883", "graduate": true, "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15883-f17/"},
       {"name": "MCS Looking Outward", "number": "38-330"}
     ]
   },
@@ -79,11 +79,11 @@
     "year": 2016,
     "courses": [
       {"name": "Math Studies Analysis I", "number": "21-235", "honors": true},
-      {"name": "Math Studies Algebra I", "number": "21-237", "honors": true, "url": "http://www.borisbukh.org/MathStudiesAlgebra1617/"},
+      {"name": "Math Studies Algebra I", "number": "21-237", "honors": true, "url": "https://www.borisbukh.org/MathStudiesAlgebra1617/"},
       {"name": "Probability Theory", "number": "21-325"},
       {"name": "Putnam Seminar", "number": "21-295", "url": "http://www.math.cmu.edu/~ploh/2016-putnam.shtml"},
-      {"name": "A Theorist's Toolkit", "number": "15-751", "graduate": true, "url": "http://www.cs.cmu.edu/~odonnell/toolkit13/"},
-      {"name": "Principles of Functional Programming", "number": "15-150", "url": "http://www.cs.cmu.edu/~15150/"},
+      {"name": "A Theorist's Toolkit", "number": "15-751", "graduate": true, "url": "https://www.cs.cmu.edu/~odonnell/toolkit13/"},
+      {"name": "Principles of Functional Programming", "number": "15-150", "url": "https://www.cs.cmu.edu/~15150/"},
       {"name": "Server-Side Scripting with Node.js", "number": "98-294"},
       {"name": "Modern Version Control with Git", "number": "98-174", "url": "https://www.andrew.cmu.edu/course/98-174/"}
     ]
@@ -109,7 +109,7 @@
     "courses": [
       {"name": "Vector Analysis", "number": "21-269", "honors": true},
       {"name": "Ordinary Differential Equations", "number": "21-261"},
-      {"name": "Great Theoretical Ideas in Computer Science", "number": "15-251", "url": "http://www.cs.cmu.edu/~aada/courses/15251s16/www/"},
+      {"name": "Great Theoretical Ideas in Computer Science", "number": "15-251", "url": "https://www.cs.cmu.edu/~aada/courses/15251s16/www/"},
       {"name": "Principles of Imperative Computation", "number": "15-122", "url": "https://www.cs.cmu.edu/~rjsimmon/15122-s16/"},
       {"name": "Research in Neuroscience", "number": "03-455"},
       {"name": "Molecules to Mind", "number": "03-161"},
@@ -122,7 +122,7 @@
     "courses": [
       {"name": "Matrix Theory", "number": "21-242", "honors": true},
       {"name": "Concepts and Proofs of Mathematics", "number": "21-128", "url": "http://www.math.cmu.edu/~jmackey/151_128/welcome.html"},
-      {"name": "Fundamentals of Programming and CS", "number": "15-112", "url": "http://www.kosbie.net/cmu/fall-15/15-112/schedule.html"},
+      {"name": "Fundamentals of Programming and CS", "number": "15-112", "url": "https://www.kosbie.net/cmu/fall-15/15-112/schedule.html"},
       {"name": "Interpretation and Argument", "number": "76-101"},
       {"name": "MCS Eureka", "number": "38-101"}
     ]

@@ -1,38 +1,3 @@
-/* Preloader */
-#preloader {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-color: #fff;
-  opacity: 1;
-  transition: opacity 0.6s ease;
-  z-index: 99;
-}
-
-#preloader.preloader-hidden {
-  opacity: 0;
-  pointer-events: none;
-}
-
-#status {
-  width: 200px;
-  height: 200px;
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  background-repeat: no-repeat;
-  background-position: center;
-  margin: -100px 0 0 -100px;
-  opacity: 1;
-  transition: opacity 0.2s ease;
-}
-
-#status.status-hidden {
-  opacity: 0;
-}
-
 /* Grid */
 .container {
   position: relative;
@@ -212,8 +177,7 @@ pre > code {
   white-space: pre; }
 
 body {
-  font-family: 'Noto Sans', sans-serif;
-  overflow: hidden; }
+  font-family: 'Noto Sans', sans-serif; }
 
 /* Shared layout */
 .container {
@@ -238,8 +202,7 @@ footer {
 .hidden { display: none; }
 
 body {
-  font-family: 'Ubuntu', sans-serif;
-  overflow: hidden; }
+  font-family: 'Ubuntu', sans-serif; }
 
 .coursework-semesters td {
   vertical-align: top;

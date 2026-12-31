@@ -1,47 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VCMG9RGD6B"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-VCMG9RGD6B');
-  </script>
-
-  <!-- Basic page metas -->
-  <meta http-equiv="Content-Type" content="text/html">
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://*.google.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://*.google.com; frame-src https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Utilities</title>
   <meta name="author" content="Taisuke Yasuda">
-  <!-- Mobile specific metas -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Vendor-->
-  <script src="//ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <link rel="stylesheet" href="//use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
-  <script defer src="//use.fontawesome.com/releases/v5.2.0/js/all.js" integrity="sha384-4oV5EgaV02iISL2ban6c/RmotsABqE4yZxZLcYMAdG7FAPsyHYAPpywE9PJo+Khy" crossorigin="anonymous"></script>
-  <link href="//cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.css" rel="stylesheet"  type="text/css">
 
-  <!-- Fonts -->
-  <link href="//fonts.googleapis.com/css?family=Ubuntu" rel="stylesheet">
-  <link href="//fonts.googleapis.com/css?family=Muli" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Ubuntu&display=swap">
+  <link rel="stylesheet" href="/assets/vendor/normalize-7.0.0/normalize.css">
+  <style>body { font-family: 'Ubuntu', sans-serif; }</style>
 
-
-  <style>
-    body {
-      font-family: 'Ubuntu', sans-serif;
-      overflow: hidden; }
-    </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VCMG9RGD6B"></script>
+  <script defer src="/assets/js/analytics.js"></script>
 </head>
 
 <body>
-  <!-- Preloader -->
-  <div id="preloader">
-    <div id="status">&nbsp;</div>
-  </div>
-
   <h2>LaTeX</h2>
     <ul>
         <li>
@@ -67,18 +44,5 @@
             <a href="https://raw.githubusercontent.com/TaisukeYasuda/taisukeyasuda.github.io/master/utils/bf_tex_cmds.py">bf_tex_cmds.py</a>: Generate bf shortcuts for tex
         </li>
     </ul>
-  
-
-  <!-- Preloader -->
-  <script type="text/javascript">
-    //<![CDATA[
-      $(window).on('load', function() { // makes sure the whole site is loaded
-        $('#status').fadeOut(); // will first fade out the loading animation
-        $('#preloader').delay(350).fadeOut('slow'); // will fade out the white DIV that covers the website.
-        $('body').delay(350).css({'overflow':'visible'});
-      })
-    //]]>
-  </script>
-
 </body>
 </html>

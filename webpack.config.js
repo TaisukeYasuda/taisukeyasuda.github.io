@@ -11,6 +11,7 @@ module.exports = {
   },
   output: {
     path: BUILD_DIR,
+    publicPath: '/assets/js/',
     filename: '[name].bundle.js',
   },
   resolve: {

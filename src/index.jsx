@@ -2,7 +2,6 @@ import React, { useLayoutEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 
 import { Academics, Footer, Header, Personal } from './components/index';
-import './css/preloader.css';
 import './css/skeleton.css';
 import './css/style.css';
 import './css/index.css';

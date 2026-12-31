@@ -28,25 +28,25 @@ const Header = () => (
           <span className="header-contact-label">Contact:</span>&emsp; yasuda.taisuke1@gmail.com
         </div>
         <p>
-          <a href="https://scholar.google.com/citations?user=c62WqiEAAAAJ&hl=en&sortby=pubdate">
-            <i className="ai ai-google-scholar-square ai-2x"></i>
+          <a href="https://scholar.google.com/citations?user=c62WqiEAAAAJ&hl=en&sortby=pubdate" aria-label="Google Scholar">
+            <i className="ai ai-google-scholar-square ai-2x" aria-hidden="true"></i>
           </a>{' '}
           &emsp;
-          <a href="https://dblp.org/pid/177/9741-2.html">
-            <i className="ai ai-dblp ai-2x"></i>
+          <a href="https://dblp.org/pid/177/9741-2.html" aria-label="DBLP">
+            <i className="ai ai-dblp ai-2x" aria-hidden="true"></i>
           </a>{' '}
           &emsp;
-          <a href="https://arxiv.org/a/yasuda_t_2.html">
-            <i className="ai ai-arxiv ai-2x"></i>
+          <a href="https://arxiv.org/a/yasuda_t_2.html" aria-label="arXiv">
+            <i className="ai ai-arxiv ai-2x" aria-hidden="true"></i>
           </a>{' '}
           &emsp;
-          <a href="/docs/cv.pdf">
-            <i className="ai ai-cv-square ai-2x"></i>
+          <a href="/docs/cv.pdf" aria-label="CV">
+            <i className="ai ai-cv-square ai-2x" aria-hidden="true"></i>
           </a>
         </p>
       </div>
       <div className="four columns">
-        <img src="/assets/img/tai.jpg" alt="Taisuke Yasuda" className="header-photo" /> <br />
+        <img src="/assets/img/tai.jpg" alt="Taisuke Yasuda" className="header-photo" width="480" height="640" fetchPriority="high" /> <br />
       </div>
     </div>
 
