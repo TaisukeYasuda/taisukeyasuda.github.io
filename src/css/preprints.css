@@ -1,0 +1,27 @@
+#preprints {
+  margin-top: 2rem;
+}
+
+.preprints-title {
+  font-size: 3em;
+  font-weight: lighter;
+  margin-bottom: 3rem;
+}
+
+.preprint {
+  scroll-margin-top: 1.5rem;
+}
+
+.preprint-abstract {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+
+.preprint-abstract p {
+  margin-bottom: 1rem;
+}
+
+.preprint-abstract p:last-child {
+  margin-bottom: 0;
+}
+footer { box-sizing: border-box; }

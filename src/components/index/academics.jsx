@@ -8,22 +8,22 @@ import {
   THESES,
 } from './academics-data';
 
-const SectionHeader = ({ section }) => (
+export const SectionHeader = ({ section }) => (
   <h4 className="academics-section-header">
     <span className="academics-section-header__label">{section}</span>
   </h4>
 );
 
-const Pitch = ({ pitch }) => (
-  <span className="academics-pitch">Summary: {pitch}</span>
+export const Pitch = ({ pitch }) => (
+  <span className="academics-pitch">{pitch}</span>
 );
 
-const PubVenue = ({ name }) => <span className="academics-pub-venue">{name}</span>;
+export const PubVenue = ({ name }) => <span className="academics-pub-venue">{name}</span>;
 const PubInSubmission = () => <span className="academics-pub-venue">In submission</span>;
 const PubSpecial = ({ name }) => <span className="academics-pub-special">{name}</span>;
 const PubSection = ({ name }) => <span className="academics-pub-section">{name}</span>;
 
-const PubTitle = ({ title, bib }) => (
+export const PubTitle = ({ title, bib }) => (
   <span>
     <span className="academics-pub-title">{title}</span>{' '}
     {bib ? (
@@ -180,7 +180,7 @@ const Teaching = () => (
   </div>
 );
 
-const ToggleLink = ({ children, onClick }) => (
+export const ToggleLink = ({ children, onClick }) => (
   <button type="button" className="academics-toggle" onClick={onClick}>
     {children}
   </button>

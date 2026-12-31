@@ -8,6 +8,7 @@ module.exports = {
   entry: {
     index: path.resolve(SRC_DIR, 'index.jsx'),
     coursework: path.resolve(SRC_DIR, 'coursework.jsx'),
+    preprints: path.resolve(SRC_DIR, 'preprints.jsx'),
   },
   output: {
     path: BUILD_DIR,

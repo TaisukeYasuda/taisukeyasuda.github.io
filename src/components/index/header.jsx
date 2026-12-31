@@ -24,6 +24,9 @@ const Header = () => (
           at Google Research, and a Junior Quantitative Trader at{' '}
           <a href="https://akunacapital.com">Akuna Capital</a>.
         </p>
+        <p>
+          New: <a href="/grok-5-notes/">Notes by Grok 5</a> on coresets, embeddings, and column selection.
+        </p>
         <div className="social-links">
           <span className="header-contact-label">Contact:</span>&emsp; yasuda.taisuke1@gmail.com
         </div>
