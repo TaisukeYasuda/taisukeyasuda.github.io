@@ -14,7 +14,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "weak_lp_regression",
         "author": null,
-        "title": "The size of weak coresets for $\\ell_p$ regression",
+        "title": "The Size of Weak Coresets for $\\ell_p$ Regression",
         "pitch": "Weak coresets for $\\ell_p$ regression need exactly $2d-\\lfloor\\varepsilon d/(2^{p-1}-1)\\rfloor$ rows for moderate $\\varepsilon$.",
         "pdf": "/docs/papers/ai/weak_lp_regression.pdf",
         "code": null,
@@ -23,7 +23,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "logistic_coresets",
         "author": null,
-        "title": "The joint dependence of logistic coresets on dimension, imbalance, and accuracy",
+        "title": "The Joint Dependence of Logistic Coresets on Dimension, Imbalance, and Accuracy",
         "pitch": "Logistic regression coresets of size $\\tilde O(d\\mu/\\varepsilon^2)$, tight for coresets formed from input rows.",
         "pdf": "/docs/papers/ai/logistic_coresets.pdf",
         "code": null,
@@ -37,7 +37,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "pacbayes_lewis",
         "author": "Taisuke Yasuda",
-        "title": "Lewis weight sampling through the PAC-Bayesian lemma",
+        "title": "Lewis Weight Sampling Through the PAC-Bayesian Lemma",
         "pitch": "A short proof that $\\tilde O(d^{1\\lor p/2}/\\varepsilon^2)$ Lewis-weighted rows give an $\\ell_p$ subspace embedding, using the PAC-Bayesian lemma on each layer of a noisy layer cake representation.",
         "pdf": "/docs/papers/ai/pacbayes_lewis.pdf",
         "code": null,
@@ -46,7 +46,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "sensitivity_survey",
         "author": null,
-        "title": "Survey: Sensitivity sampling and $\\ell_p$ subspace embeddings",
+        "title": "Survey: Sensitivity Sampling and $\\ell_p$ Subspace Embeddings",
         "pitch": "Sensitivity sampling and its connections to approximation theory, with matching lower bounds at high accuracy in terms of the total sensitivity $S$.",
         "pdf": "/docs/papers/ai/sensitivity_survey.pdf",
         "code": null,
@@ -55,7 +55,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "oblivious_l1",
         "author": null,
-        "title": "Tight lower bounds for oblivious $\\ell_1$ subspace embeddings",
+        "title": "Tight Lower Bounds for Oblivious $\\ell_1$ Subspace Embeddings",
         "pitch": "Oblivious $\\ell_1$ embeddings need $\\exp(\\Omega(d/(\\varepsilon\\delta)))$ rows, matching the exponent of the known upper bound up to logarithmic factors.",
         "pdf": "/docs/papers/ai/oblivious_l1.pdf",
         "code": null,
@@ -64,7 +64,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "lp_bases",
         "author": null,
-        "title": "Well-conditioned bases for subspaces of $\\ell_p$",
+        "title": "Well-Conditioned Bases for Subspaces of $\\ell_p$",
         "pitch": "Every $d$-dimensional subspace of $\\ell_p$, $1<p<2$, has a $(d^{1/p},O(1),p)$-well-conditioned basis, uniformly in $p$. This settles a curiosity, with no new algorithmic application.",
         "pdf": "/docs/papers/ai/lp_bases.pdf",
         "code": null,
@@ -78,7 +78,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "greedy_css",
         "author": null,
-        "title": "Greedy column subset selection needs a logarithmic factor",
+        "title": "Greedy Column Subset Selection Needs a Logarithmic Factor",
         "pitch": "For $k\\ge2$, greedy needs $\\Theta(k(\\log\\rho+1/\\varepsilon))$ columns to reach $(1+\\varepsilon)\\mathrm{OPT}$. The same bound holds for the error of the whole span in $\\ell_p$ subspace approximation.",
         "pdf": "/docs/papers/ai/greedy_css.pdf",
         "code": null,
@@ -87,7 +87,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "lasso_greedy",
         "author": null,
-        "title": "One-shot lasso captures a fraction of the best sparse improvement",
+        "title": "One-Shot Lasso Captures a Fraction of the Best Sparse Improvement",
         "pitch": "Refitting on the $k$ unit-norm columns selected by the lasso captures a $1/(1+L_S/\\mu_T)$ fraction of the best $k$-sparse improvement. Either the lasso or greedy methods can outperform the other by a large factor.",
         "pdf": "/docs/papers/ai/lasso_greedy.pdf",
         "code": null,
@@ -96,7 +96,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "huber_css",
         "author": null,
-        "title": "Square-root distortion for Huber-loss column subset selection",
+        "title": "Square-Root Distortion for Huber-Loss Column Subset Selection",
         "pitch": "An elementary proof of distortion $O(\\sqrt k)$ with $O(k\\log d)$ columns, and a tradeoff for fewer columns.",
         "pdf": "/docs/papers/ai/huber_css.pdf",
         "code": null,
@@ -105,7 +105,7 @@ export const PREPRINT_GROUPS = [
       {
         "id": "lp_subspace_approx",
         "author": null,
-        "title": "The polynomial-time approximability of $\\ell_p$ subspace approximation",
+        "title": "The Polynomial-Time Approximability of $\\ell_p$ Subspace Approximation",
         "pitch": "A $(1+\\varepsilon)\\gamma_p$-approximation for all $k$ and $p>2$, matching the known hardness threshold. Known work also gives conditional hardness for $p<2$.",
         "pdf": "/docs/papers/ai/lp_subspace_approx.pdf",
         "code": null,
