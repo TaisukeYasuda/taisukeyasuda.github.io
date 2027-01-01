@@ -35,6 +35,15 @@ export const PREPRINT_GROUPS = [
     "heading": "Embeddings",
     "papers": [
       {
+        "id": "pacbayes_lewis",
+        "author": "Taisuke Yasuda",
+        "title": "Lewis weight sampling through the PAC-Bayesian lemma",
+        "pitch": "A short proof that $\\tilde O(d^{1\\lor p/2}/\\varepsilon^2)$ Lewis-weighted rows give an $\\ell_p$ subspace embedding, using the PAC-Bayesian lemma on each layer of a noisy layer cake representation.",
+        "pdf": "/docs/papers/ai/pacbayes_lewis.pdf",
+        "code": null,
+        "abstract": "<p>We prove that \\(\\widetilde O(d^{1\\lor p/2}/\\varepsilon^2)\\) rows sampled by Lewis weights form an \\(\\ell_p\\) subspace embedding for every fixed \\(p\\ge1\\), matching up to logarithmic factors the bounds of Bourgain, Lindenstrauss, and Milman and of Talagrand. The proof replaces chaining by the PAC-Bayesian lemma. We apply the lemma to each layer of a noisy layer cake representation of \\(|t|^p\\).</p>"
+      },
+      {
         "id": "sensitivity_survey",
         "author": null,
         "title": "Survey: Sensitivity sampling and $\\ell_p$ subspace embeddings",
