@@ -22,7 +22,7 @@ const Preprint = ({ paper }) => {
     <li id={paper.id} className="preprint">
       <PubTitle title={paper.title} /> <br />
       {paper.author ? `${paper.author}, proofs by Grok 5` : 'Proofs by Grok 5'} <br />
-      <PubVenue name={paper.author ? 'Preprint, December 2026' : 'Note, December 2026'} />
+      <PubVenue name={`${paper.author ? 'Preprint' : 'Note'}, ${paper.date || 'December 2026'}`} />
       <br />
       {paper.pdf ? (
         <span>

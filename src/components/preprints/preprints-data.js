@@ -35,6 +35,16 @@ export const PREPRINT_GROUPS = [
     "heading": "Embeddings",
     "papers": [
       {
+        "id": "gibbs_lewis",
+        "author": null,
+        "title": "$\\ell_p$ Gibbs Scores Are Lewis Weights",
+        "pitch": "For $1\\le p\\le2$, the Lewis weight of every row agrees up to a constant factor with its average contribution under the Gibbs measure $e^{-\\|Ax\\|_p^p}$. In Lewis position, that measure is nearly isotropic.",
+        "pdf": "/docs/papers/ai/gibbs_lewis.pdf",
+        "code": null,
+        "abstract": "<p>We prove that for \\(1\\le p\\le2\\), the \\(\\ell_p\\) Lewis weight of each row of a matrix \\(A\\) agrees up to an absolute constant factor with the importance score that Jambulapati, Lee, Liu, and Sidford obtain by averaging \\(\\lvert \\langle a_i,x\\rangle\\rvert^p\\) against the Gibbs measure with density proportional to \\(e^{-\\lVert Ax\\rVert_{p}^p}\\). The underlying geometric fact is that in Lewis position the covariance of this measure is within absolute constants of the identity. The proof represents the Gibbs measure as a mixture of Gaussians. As an application, we give a short PAC-Bayesian analysis of Lewis weight sampling that uses the Gibbs measure as its prior.</p>",
+        "date": "January 2027"
+      },
+      {
         "id": "pacbayes_lewis",
         "author": "Taisuke Yasuda",
         "title": "Lewis Weight Sampling Through the PAC-Bayesian Lemma",
