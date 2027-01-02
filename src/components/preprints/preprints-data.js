@@ -9,7 +9,8 @@ export const PREPRINT_GROUPS = [
         "pitch": "Ridge Lewis weights sum to $O(k)$ at ridge parameter $\\mathrm{OPT}/k$, and their Gram matrix gives a bicriteria solution. One round of sampling recovers the known coreset size and extends it to the online setting.",
         "pdf": "/docs/papers/ai/ridge_lewis.pdf",
         "code": null,
-        "abstract": "<p>We show new connections between ridge Lewis weights and \\(\\ell_p\\) subspace approximation. These weights sum to \\(O(k)\\) when the ridge parameter is \\(\\mathrm{OPT}/k\\), where \\(\\mathrm{OPT}\\) is the optimal cost of a \\(k\\)-dimensional subspace, generalizing a connection between ridge leverage scores and low rank approximation in the Frobenius norm shown by Cohen, Musco, and Musco. The leading eigenvectors of their Gram matrix then span an \\(O(k)\\)-dimensional subspace of cost \\(O(\\mathrm{OPT})\\). One round of sampling by ridge Lewis weights gives a strong coreset of \\(\\widetilde O(k^{1\\lor p/2}/\\varepsilon^2)\\) rows. This matches the size of Lin, Mirrokni, and Woodruff and, for \\(p&lt;2\\), the lower bound of Li, Wang, and Woodruff up to logarithmic factors. We achieve the same size online, which improves on the online coresets of Woodruff and Yasuda.</p>"
+        "abstract": "<p>We show new connections between ridge Lewis weights and \\(\\ell_p\\) subspace approximation. These weights sum to \\(O(k)\\) when the ridge parameter is \\(\\mathrm{OPT}/k\\), where \\(\\mathrm{OPT}\\) is the optimal cost of a \\(k\\)-dimensional subspace, generalizing a connection between ridge leverage scores and low rank approximation in the Frobenius norm shown by Cohen, Musco, and Musco. The leading eigenvectors of their Gram matrix then span an \\(O(k)\\)-dimensional subspace of cost \\(O(\\mathrm{OPT})\\). One round of sampling by ridge Lewis weights gives a strong coreset of \\(\\widetilde O(k^{1\\lor p/2}/\\varepsilon^2)\\) rows. This matches the size of Lin, Mirrokni, and Woodruff and, for \\(p&lt;2\\), the lower bound of Li, Wang, and Woodruff up to logarithmic factors. We achieve the same size online, which improves on the online coresets of Woodruff and Yasuda.</p>",
+        "lean": "https://github.com/TaisukeYasuda/taisukeyasuda.github.io/tree/master/lean/ridge_lewis"
       },
       {
         "id": "weak_lp_regression",
@@ -42,7 +43,8 @@ export const PREPRINT_GROUPS = [
         "pdf": "/docs/papers/ai/gibbs_lewis.pdf",
         "code": null,
         "abstract": "<p>We prove that for \\(1\\le p\\le2\\), the \\(\\ell_p\\) Lewis weight of each row of a matrix \\(A\\) agrees up to an absolute constant factor with the importance score that Jambulapati, Lee, Liu, and Sidford obtain by averaging \\(\\lvert \\langle a_i,x\\rangle\\rvert^p\\) against the Gibbs measure with density proportional to \\(e^{-\\lVert Ax\\rVert_{p}^p}\\). The underlying geometric fact is that in Lewis position the covariance of this measure is within absolute constants of the identity. The proof represents the Gibbs measure as a mixture of Gaussians. As an application, we give a short PAC-Bayesian analysis of Lewis weight sampling that uses the Gibbs measure as its prior.</p>",
-        "date": "January 2027"
+        "date": "January 2027",
+        "lean": "https://github.com/TaisukeYasuda/taisukeyasuda.github.io/tree/master/lean/gibbs_lewis"
       },
       {
         "id": "pacbayes_lewis",

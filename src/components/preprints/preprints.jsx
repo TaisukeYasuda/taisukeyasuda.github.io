@@ -36,6 +36,11 @@ const Preprint = ({ paper }) => {
           {' '}[<a href={paper.code}>code</a>]
         </span>
       ) : null}
+      {paper.lean ? (
+        <span>
+          {' '}[<a href={paper.lean}>lean</a>]
+        </span>
+      ) : null}
       {paper.abstract ? (
         <span>
           {' '}[

@@ -1,0 +1,100 @@
+import RidgeLewis.Basic
+import RidgeLewis.Mass
+import RidgeLewis.Exist
+import RidgeLewis.Geom
+import RidgeLewis.Bicriteria
+import RidgeLewis.Online
+import RidgeLewis.Adaptive
+import RidgeLewis.Prob
+import RidgeLewis.Coreset
+#print axioms RidgeLewis.app_outer
+#print axioms RidgeLewis.app_gram
+#print axioms RidgeLewis.quad_gram
+#print axioms RidgeLewis.quad_outer
+#print axioms RidgeLewis.quad_add
+#print axioms RidgeLewis.quad_shift
+#print axioms RidgeLewis.app_shift
+#print axioms RidgeLewis.quad_smul
+#print axioms RidgeLewis.quad_M
+#print axioms RidgeLewis.isRidge_gram
+#print axioms RidgeLewis.rho_pos
+#print axioms RidgeLewis.isRidge_M
+#print axioms RidgeLewis.IsRidge.det_pos
+#print axioms RidgeLewis.IsRidge.inner_symm
+#print axioms RidgeLewis.IsRidge.app_inv
+#print axioms RidgeLewis.IsRidge.inv_app
+#print axioms RidgeLewis.IsRidge.invQuad_eq
+#print axioms RidgeLewis.IsRidge.le_invQuad
+#print axioms RidgeLewis.IsRidge.sq_inner_le
+#print axioms RidgeLewis.IsRidge.invQuad_nonneg
+#print axioms RidgeLewis.IsRidge.invQuad_pos
+#print axioms RidgeLewis.IsRidge.invQuad_le
+#print axioms RidgeLewis.IsRidge.norm_inv_le
+#print axioms RidgeLewis.invQuad_le_mul
+#print axioms RidgeLewis.exists_split
+#print axioms RidgeLewis.sherman_morrison
+#print axioms RidgeLewis.det_add_outer
+#print axioms RidgeLewis.exists_spectral
+#print axioms RidgeLewis.resid_mem
+#print axioms RidgeLewis.norm_resid_le
+#print axioms RidgeLewis.cost_nonneg
+#print axioms RidgeLewis.opt_nonneg
+#print axioms RidgeLewis.opt_le
+#print axioms RidgeLewis.le_opt
+#print axioms RidgeLewis.rho_rpow
+#print axioms RidgeLewis.sq_div_rho_rpow
+#print axioms RidgeLewis.IsRLW.q_eq
+#print axioms RidgeLewis.IsRLW.tau_eq
+#print axioms RidgeLewis.IsRLW.oneSided
+#print axioms RidgeLewis.IsOneSided.q_le
+#print axioms RidgeLewis.holder_sum
+#print axioms RidgeLewis.young_mass
+#print axioms RidgeLewis.mass_of_split
+#print axioms RidgeLewis.mass_bound
+#print axioms RidgeLewis.mass_bound_opt
+#print axioms RidgeLewis.mass_bound_scale
+#print axioms RidgeLewis.weight_le
+#print axioms RidgeLewis.S_le
+#print axioms RidgeLewis.S_cert
+#print axioms RidgeLewis.exists_rlw
+#print axioms RidgeLewis.rlw_unique
+#print axioms RidgeLewis.contraction
+#print axioms RidgeLewis.geom_row
+#print axioms RidgeLewis.geom_le_two
+#print axioms RidgeLewis.geom_gram
+#print axioms RidgeLewis.geom_ge_two
+#print axioms RidgeLewis.geom_matrix
+#print axioms RidgeLewis.dom_le_two
+#print axioms RidgeLewis.dom_gram
+#print axioms RidgeLewis.dom_gt_two
+#print axioms RidgeLewis.bicriteria
+#print axioms RidgeLewis.bicriteria_frame
+#print axioms RidgeLewis.bicriteria_opt
+#print axioms RidgeLewis.mass_equiv
+#print axioms RidgeLewis.sensitivity
+#print axioms RidgeLewis.sensitivity_opt
+#print axioms RidgeLewis.exists_online
+#print axioms RidgeLewis.online_scalar
+#print axioms RidgeLewis.online_oneSided
+#print axioms RidgeLewis.online_mass
+#print axioms RidgeLewis.online_mass_opt
+#print axioms RidgeLewis.online_dom
+#print axioms RidgeLewis.online_dom_fails
+#print axioms RidgeLewis.cert_le_two
+#print axioms RidgeLewis.cert_gt_two
+#print axioms RidgeLewis.exists_adaptive
+#print axioms RidgeLewis.adaptive_oneSided
+#print axioms RidgeLewis.adaptive_cert
+#print axioms RidgeLewis.adaptive_later
+#print axioms RidgeLewis.adaptive_mass
+#print axioms RidgeLewis.bexp_one
+#print axioms RidgeLewis.bexp_weight
+#print axioms RidgeLewis.expectedSize_eq
+#print axioms RidgeLewis.prob_ge_of_bexp
+#print axioms RidgeLewis.symm_contract
+#print axioms RidgeLewis.bexp_supAbs_sq_le
+#print axioms RidgeLewis.bexp_quad_le
+#print axioms RidgeLewis.nonempty_averaging
+#print axioms RidgeLewis.coreset_one_oversample
+#print axioms RidgeLewis.coreset_one
+#print axioms RidgeLewis.online_coreset_one
